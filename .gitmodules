@@ -1,0 +1,3 @@
+[submodule "posix-uefi"]
+	path = libuefi
+	url = https://gitlab.com/bztsrc/posix-uefi.git
