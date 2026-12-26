@@ -1,0 +1,3 @@
+## Credits
+- **AudioDxe (`EFI_AUDIO_IO_PROTOCOL`)**: Originally created by Goldfish64 and maintained by Acidanthera, licensed under the BSD 3-Clause License.
+- **POSIX-UEFI**: Lightweight UEFI build environment by bzt ([POSIX-UEFI](https://gitlab.com)), licensed under the MIT License.
