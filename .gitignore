@@ -52,3 +52,11 @@ Mkfile.old
 
 # debug information files
 *.dwo
+
+# some extras
+
+*.EFI
+*.efi
+*.ogg
+*.pcm
+.vscode
